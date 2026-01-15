@@ -1,0 +1,22 @@
+@import 'components/fonts';
+@import 'components/header';
+@import 'components/main';
+@import 'components/achievments';
+@import 'components/gallery';
+@import 'components/download';
+@import 'components/footer';
+@import 'components/reset';
+@import 'components/faq';
+
+.wrapper{
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    box-sizing: border-box;
+    font-family: PoppinsM, sans-serif;
+}
+.hidden-height{
+  height: 0;
+  overflow: hidden;
+  padding: 0;
+}

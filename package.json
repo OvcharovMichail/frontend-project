@@ -1,0 +1,12 @@
+{
+  "name": "preprocessors",
+  "version": "0.0.1",
+  "private": "true",
+  "scripts": {
+    "start": "sass --watch styles/style.scss styles/style.css",
+    "build": "sass styles/style.scss styles/style.css"
+  },
+  "devDependencies": {
+    "sass": "1.94.0"
+  }
+}
