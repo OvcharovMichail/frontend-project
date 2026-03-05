@@ -19,7 +19,19 @@
     padding: 16px 0;
   }
   &__answer{
-    padding: 16px 0;
+    height: 0;
+    overflow: hidden;
+    &--visible{
+      padding: 16px 0;
+      height: max-content;
+    }
+  }
+  &__image{
+    transition: transform 0.3s ease-in;
+
+    &--clicked {
+      transform: rotate(45deg);
+    }
   }
 }
 @media (max-width: 768px){
