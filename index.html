@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Title</title>
+	<link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+	<header class="header wrapper">
+		<div class="header__logo_box">
+			<img class="header__logo" src="images/logo.png" alt="logo">
+		</div>
+		<ul class="header__list">
+			<li class="header__list_item">Mobile App</li>
+			<li class="header__list_item">FAQs</li>
+			<li class="header__list_item">Contacts</li>
+			<li class="header__list_item">Sign Up</li>
+		</ul>
+		<img src="images/Menu.png" alt="menu" class="header__burger-menu">
+		<div class="header__menu">
+			<ul class="header__menu-list">
+				<li class="header__list_item">Mobile App</li>
+				<li class="header__list_item">FAQs</li>
+				<li class="header__list_item">Contacts</li>
+				<li class="header__list_item">Sign Up</li>
+			</ul>
+		</div>
+		<div class="header__menu">
+			<button id="menu-close-btn" class="header__menu-btn">X</button>
+			<ul class="header__menu-list">
+				<li class="header__list-item">Mobile App</li>
+				<li class="header__list-item">FAQs</li>
+				<li class="header__list-item">Contact</li>
+				<li class="header__list-item">Sign Up</li>
+			</ul>
+		</div>
+	</header>
+	<main class="main wrapper">
+		<div class="main__data">
+			<h1 class="main__title">Skip the Climbing, Catch the Bus</h1>
+			<p class="main__text">
+				We sell tickets to the best seats in the house - houses on wheels, that
+			is! Get ready for jaw-dropping views without breaking a sweat.
+			</p>
+			<div class="main__radio_btns">
+				<div class="main__radio_box">
+					<input type="radio" name="way" id="trip" value="1" checked>
+					<label for="trip">Round trip</label>
+				</div>
+				<div class="main__radio_box">
+					<input type="radio" name="way" id="one-way" value="0">
+					<label for="one-way">One way</label>
+				</div>
+				<div class="main__counter_box">
+					<img class="main__person_icon" src="images/person.png" alt="person">
+					<button class="main__counter_btn" id="minus-btn">
+						<img class="main__btn_icon" src="images/Minus.png" alt="minus">
+					</button>
+					<span class="main__counter" id="passenger-count">1</span>
+					<button class="main__counter_btn" id="plus-btn">
+						<img class="main__btn_icon" src="images/plus.png" alt="plus">
+					</button>
+				</div>
+			</div>
+			<div class="main__block">
+				<div class="main__item">
+					<p class="main__item__header">Departure</p>
+					<div class="main__item__container">
+					<input class="main__item__container__input"
+					       placeholder="Your city/station"
+					       id="city-input"
+					       autocomplete="off">
+						<span id="clear-city-input">x</span>
+					</div>
+					<ul id="list"></ul>
+				</div>
+				<div class="main__item">
+					<p class="main__item__header">Arrival</p>
+					<div class="main__item__container">
+					<input class="main__item__container__input"
+					       placeholder="Where to?"
+					       id="city-input-2"
+					       autocomplete="off">
+						<span id="clear-city-input-2">x</span>
+					</div>
+					<ul id="list-2"></ul>
+				</div>
+				<div class="main__item">
+					<p class="main__item__header">Pick your lucky day</p>
+					<div class="main__item__container">
+					<div class="main__item__container__input">
+						<img class="main__item__container__input__calendar" src="images/calendar.png" alt="calendar" id="hide">
+						<span class="main__item__container__input__text" id="depart">Depart</span>
+					</div>
+					</div>
+				</div>
+				<div class="main__item">
+					<div class="main__item__container" id="returned-item">
+					<div class="main__item__container__input">
+						<img class="main__item__container__input__calendar" src="images/calendar.png" alt="calendar">
+						<span class="main__item__container__input__text" id="return">Return</span>
+					</div>
+					</div>
+				</div>
+				<div class="calendar" id="calendar">
+					<div>
+						<button type="button" id="prev"><</button>
+						<button type="button" id="next">></button>
+					</div>
+					<div class="month-box" id="month-box"></div>
+					<div class="box-reset-apply">
+						<button type="button" id="reset">reset</button>
+						<button type="button" id="apply">apply</button>
+					</div>
+				</div>
+			</div>
+			<button class="main__btn" id="send-form">Find My Alpline Ride</button>
+		</div>
+		<img class="main__img" src="images/hero.png" alt="hero_img">
+	</main>
+	<div class="achievments wrapper">
+		<div class="achievments__item">
+			<span class="achievments__item__number">68k+</span>
+			<span class="achievments__item__text">Track kilometers</span>
+		</div>
+		<div class="achievments__item">
+			<span class="achievments__item__number">1.4M+</span>
+			<span class="achievments__item__text">Photos Taken</span>
+		</div>
+		<div class="achievments__item">
+			<span class="achievments__item__number">23M+</span>
+			<span class="achievments__item__text">Altitude Gained</span>
+		</div>
+		<div class="achievments__item">
+			<span class="achievments__item__number">165+</span>
+			<span class="achievments__item__text">Years of history</span>
+		</div>
+	</div>
+	<div class="gallery wrapper">
+		<p class="gallery__header">Glimpses of Glory</p>
+		<div class="gallery__main">
+			<div class="gallery__left">
+				<img src="images/img1.png" alt="image">
+				<img src="images/img2.png" alt="image">
+			</div>
+			<div class="gallery__right">
+				<div class="gallery__right_top">
+					<img src="images/img5.png" alt="image" class="gallery__image_top_left">
+					<img src="images/img4.png" alt="image" class="gallery__image_top_right">
+				</div>
+				<img src="images/img3.png" alt="image">
+			</div>
+		</div>
+	</div>
+	<div class="download wrapper">
+		<p class="download__header">Free downloads app now</p>
+		<div class="download__images">
+			<div class="download__images__box">
+				<img src="images/google.png" alt="google-play">
+			</div>
+			<div class="download__images__box">
+				<img src="images/huawei.png" alt="huawei">
+			</div>
+			<div class="download__images__box">
+				<img src="images/app.png" alt="appstore">
+			</div>
+		</div>
+	</div>
+	<div class="faq wrapper">
+		<p class="faq__title">FAQs.</p>
+		<div class="faq__item">
+			<div class="faq__question__box">
+				<p class="faq__question">Alpine Bus Journeys?</p>
+				<img src="images/crux.png" alt="crux">
+			</div>
+			<div class="faq__answer">
+			<p class="faq__answer--visible">
+				Forget crowded cities! Alpine Bus Journeys are your comfy seat with panoramic windows
+				to breathtaking mountain vistas, charming villages, and air so fresh it might make you yodel
+				(please don't, unless you're outside). It's transportation with a side of unparalleled
+				scenery (and maybe a hairpin turn).
+			</p>
+			</div>
+		</div>
+		<div class="faq__item">
+			<div class="faq__question__box">
+			<p class="faq__question">What about seating options?</p>
+			<img src="images/crux.png" alt="crux">
+			</div>
+			<div class="faq__answer">
+				<p class="faq__answer--visible">
+					Generally, you'll find comfy standard seats
+					(great views, great value, maybe great new friends) and perhaps slightly
+					better seats with extra legroom. All offer a front-row seat to the greatest
+					show on Earth – the Alps!
+				</p>
+			</div>
+		</div>
+		<div class="faq__item">
+			<div class="faq__question__box">
+			<p class="faq__question">What is the Alpine Wallet?</p>
+			<img src="images/crux.png" alt="crux">
+			</div>
+			<div class="faq__answer">
+				<p class="faq__answer--visible">
+					It's your digital stash of cash that makes booking bus tickets smoother than a
+					perfectly paved mountain road. Load it up and watch your travel dreams become
+					reality faster than a bus goes downhill.
+				</p>
+			</div>
+		</div>
+		<div class="faq__item">
+			<div class="faq__question__box">
+			<p class="faq__question">Why a Bus Station Fee?</p>
+			<img src="images/crux.png" alt="crux">
+			</div>
+			<div class="faq__answer">
+				<p class="faq__answer--visible">
+					A small contribution to ensure the station is clean, has reasonably fresh mountain
+					air (filtered from bus fumes), and enough signs pointing you towards your bus, not away
+					from it. Sometimes covers the cost of moving rogue bicycles.
+				</p>
+			</div>
+		</div>
+		<div class="faq__item">
+			<div class="faq__question__box">
+			<p class="faq__question">My Altitude Score?</p>
+			<img src="images/crux.png" alt="crux">
+			</div>
+			<div class="faq__answer">
+				<p class="faq__answer--visible">
+					Your loyalty points for cruising the mountain roads! Higher scores might get
+					you priority boarding (less elbowing for the best window seat!) or maybe just
+					bragging rights among fellow peak-passengers who prefer four wheels.
+				</p>
+			</div>
+		</div>
+		<div class="faq__item">
+			<div class="faq__question__box">
+			<p class="faq__question">Why are buses late?</p>
+			<img src="images/crux.png" alt="crux">
+			</div>
+			<div class="faq__answer">
+				<p class="faq__answer--visible">
+					Sometimes it's the weather (snow happens!), sometimes a sudden flock of particularly
+					slow-moving sheep on the road, and sometimes the driver just had to stop for a photo
+					of that view. Or maybe they got stuck behind a tractor. Welcome to "Mountain Road Time"!
+				</p>
+			</div>
+		</div>
+	</div>
+	<footer class="footer wrapper">
+		<div class="footer__top__box">
+			<div class="contacts">
+				<p class="contacts__title">Contact us</p>
+				<p class="contacts__text">+41 98765 43210</p>
+				<p class="contacts__text">hello@peakpasses.eu</p>
+				<p class="contacts__address">Alpenblick Strasse 7,<br>12345 - Edelweiss Town, Alps</p>
+			</div>
+		</div>
+		<div class="footer__bottom__box">
+			<img class="footer__logo" src="images/logo2.png" alt="logo">
+			<div class="footer__links">
+				<ul class="footer__list">
+					<li class="footer__list__item">About</li>
+					<li class="footer__list__item">How it works</li>
+					<li class="footer__list__item">Featured</li>
+					<li class="footer__list__item">Partnership</li>
+					<li class="footer__list__item">Bussiness Relation</li>
+				</ul>
+				<ul class="footer__list">
+					<li class="footer__list__item">Community</li>
+					<li class="footer__list__item">Events</li>
+					<li class="footer__list__item">Blog</li>
+					<li class="footer__list__item">Podcast</li>
+					<li class="footer__list__item">Invite a friend</li>
+				</ul>
+				<ul class="footer__list">
+					<li class="footer__list__item">Socials</li>
+					<li class="footer__list__item">Discord</li>
+					<li class="footer__list__item">Instagram</li>
+					<li class="footer__list__item">Twitter</li>
+					<li class="footer__list__item">Facebook</li>
+				</ul>
+			</div>
+		</div>
+		<div class="footer__date">
+			<p>English: 2025 Peak Passages</p>
+			<p>All Rights Reserved (Especially the Window Seats)</p>
+		</div>
+	</footer>
+	<script type="module" src="scripts/script.js"></script>
+</body>
+</html>
